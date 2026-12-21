@@ -9,7 +9,7 @@ suggesting and ranking documents.
 
 ## Project Structure
 
-DSA
+DSA/
 dsa-search-engine/
 ├── dataset/
 │   ├── docs/                   # Untouched 30 .txt files
