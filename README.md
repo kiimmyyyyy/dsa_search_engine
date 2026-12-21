@@ -8,7 +8,7 @@ suggesting and ranking documents.
 
 
 ## Project Structure
-
+"""
 DSA/
 dsa-search-engine/
 ├── dataset/
@@ -24,7 +24,7 @@ dsa-search-engine/
 │   └── run_tests.py            # Automated script verifying STANDARD_TEST_CASES.md
 ├── main.py                     # Entry point that loads dataset/docs/ and launches GUI
 └── README.md                   # Setup and run instructions
-
+"""
 ## End-to-End Query Flow
 | Stage / Module | Role | Example |
 | :--- | :--- | :--- |
