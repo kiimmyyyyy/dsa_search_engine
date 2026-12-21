@@ -44,5 +44,15 @@ DSA/
 | `TrieNode` (`object`) | `children{}`, `is_end`, `frequency` | `O(L)` word len | Condenses prefixes into single tree paths |
 | `scores` (`dict`) | `filename -> float_score` | `O(1)` avg | Totals relevance scores per matching document |
 
+## Group Roles
+
+| Member | Role |
+| :--- | :--- |
+| Yanga, Princess Faye | Indexing Lead |
+| Alvarado, Kimberly | Ranking and Query Lead |
+| Briza, Pryllanie Kirsten | Autocomplete and Autocorrect Lead |
+| Siate, Shawn Ashley | GUI Developer |
+| Umali, Leslie Ann G. | Documentation and Testing Lead |
+
 ## Documentation
 https://drive.google.com/file/d/1CohGsQe9sp5nw6YkT9If9zyIENH1XVw4/view?usp=sharing
