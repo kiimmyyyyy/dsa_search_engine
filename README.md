@@ -15,3 +15,6 @@ dsa-search-engine/
 │   └── run_tests.py            # Automated script verifying STANDARD_TEST_CASES.md
 ├── main.py                     # Entry point that loads dataset/docs/ and launches GUI
 └── README.md                   # Setup and run instructions
+
+##Documentation
+https://drive.google.com/file/d/1CohGsQe9sp5nw6YkT9If9zyIENH1XVw4/view?usp=sharing
