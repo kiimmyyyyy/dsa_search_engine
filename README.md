@@ -1,3 +1,8 @@
+DocSearchEngine
+DSA DocSearchEngine is a fast and localized search engine tool that is made for desktops using Python. It searches and indexes across all given and saved documents. In order to have quick access on retrieving documents, this engine begins at startup, with real-time autocomplete, suggesting and ranking documents. 
+
+
+
 ## Project Structure
 
 DSA
