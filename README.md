@@ -25,7 +25,7 @@ dsa-search-engine/
 ├── main.py                     # Entry point that loads dataset/docs/ and launches GUI
 └── README.md                   # Setup and run instructions
 
-
+## End-to-End Query Flow
 | Stage / Module | Role | Example |
 | :--- | :--- | :--- |
 | **Tokenizer**<br>(`src/tokenizer.py`) | Cleans inputted text by converting all letters to lowercase and extracting whole alphanumeric words. | **Input:** `'AlGorithm'`<br>**Lowercase:** `'algorithm'` |
