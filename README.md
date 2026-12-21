@@ -34,7 +34,15 @@ DSA/
 | **Autocorrect**<br>(`src/autocorrect.py`) | Corrects spelling mistakes using Levenshtein edit distance to measure word similarity. | **Input:** `'dijksta'`<br>**Best Match:** `'dijkstra'` (edit distance `1`, inserting `'r'`) |
 | **Inverted Index**<br>(`src/indexer.py` & `src/engine.py`) | Retrieves and ranks the best-matching documents for the cleaned query. | Maps cleaned query tokens to relevant documents via TF-IDF scoring. |
 
+## Structures Summary
 
+| Structure | Key | Insert | Role |
+| :--- | :--- | :--- | :--- |
+| `documents` (`dict`) | `filename -> (title, full_text)` | `O(1)` avg | Acts as the storage for raw snippets and lets the documents load in an instant |
+| `inverted_index` (`dict`) | `token -> {filename: term_count}` | `O(1)` avg | Avoids full corpus scans by mapping words directly to files |
+| `word_freq` (`dict`) | `token -> corpus_total` | `O(1)` avg | Provides autocomplete suggestions and fixes spellings |
+| `TrieNode` (`object`) | `children{}`, `is_end`, `frequency` | `O(L)` word len | Condenses prefixes into single tree paths |
+| `scores` (`dict`) | `filename -> float_score` | `O(1)` avg | Totals relevance scores per matching document |
 
 ## Documentation
 https://drive.google.com/file/d/1CohGsQe9sp5nw6YkT9If9zyIENH1XVw4/view?usp=sharing
