@@ -25,5 +25,15 @@ dsa-search-engine/
 ├── main.py                     # Entry point that loads dataset/docs/ and launches GUI
 └── README.md                   # Setup and run instructions
 
+
+| Stage / Module | Role | Example |
+| :--- | :--- | :--- |
+| **Tokenizer**<br>(`src/tokenizer.py`) | Cleans inputted text by converting all letters to lowercase and extracting whole alphanumeric words. | **Input:** `'AlGorithm'`<br>**Lowercase:** `'algorithm'` |
+| **Trie Prefix**<br>(`src/trie.py`) | Suggests the best-matching words based on prefix traversal. | **Input:** `'alg'`<br>**Traversal:** `a → l → g`<br>**Output:** `['algorithms', 'algorithm', 'algebra']` |
+| **Autocorrect**<br>(`src/autocorrect.py`) | Corrects spelling mistakes using Levenshtein edit distance to measure word similarity. | **Input:** `'dijksta'`<br>**Best Match:** `'dijkstra'` (edit distance `1`, inserting `'r'`) |
+| **Inverted Index**<br>(`src/indexer.py` & `src/engine.py`) | Retrieves and ranks the best-matching documents for the cleaned query. | Maps cleaned query tokens to relevant documents via TF-IDF scoring. |
+
+
+
 ## Documentation
 https://drive.google.com/file/d/1CohGsQe9sp5nw6YkT9If9zyIENH1XVw4/view?usp=sharing
