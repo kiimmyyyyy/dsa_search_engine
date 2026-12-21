@@ -1,0 +1,5 @@
+Binary Search Trees and Balanced Traversal
+
+A binary search tree organizes nodes hierarchically so that every key in the left subtree is smaller than the parent node and every key in the right subtree is greater. This ordering property supports efficient searching, insertion, and sorted inorder traversal.
+
+When data arrives in sorted order, an unbalanced binary search tree can degrade into a chain with linear search time. Self balancing binary search trees such as AVL trees and Red Black trees automatically perform rotations to keep tree height logarithmic. Balanced binary trees are used in database indexing, memory allocators, and ordered dictionaries.

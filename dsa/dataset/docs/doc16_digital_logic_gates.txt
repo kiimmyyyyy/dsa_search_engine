@@ -1,0 +1,5 @@
+Digital Logic Gates and Combinational Circuits
+
+Digital electronics represent binary information using high and low voltage levels corresponding to ones and zeros. Fundamental logic gates including AND, OR, NOT, NAND, NOR, and XOR combine binary inputs to produce deterministic digital outputs. Using Boolean algebra and Karnaugh maps, engineers simplify logic expressions to reduce gate count and power consumption.
+
+Combinational circuits such as adders, multiplexers, and decoders depend solely on current inputs. Sequential circuits add flip flops and clock signals to store state, forming registers, counters, and finite state machines inside digital processors.

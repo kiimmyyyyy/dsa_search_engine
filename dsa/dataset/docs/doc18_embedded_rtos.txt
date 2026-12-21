@@ -1,0 +1,5 @@
+Real Time Operating Systems for Embedded Devices
+
+A Real Time Operating System schedules concurrent embedded tasks with strict timing deadlines. Unlike general purpose desktop systems that optimize for average throughput, an RTOS guarantees predictable interrupt latency and deterministic task switching.
+
+Tasks communicate safely using semaphores, mutexes, and message queues. Priority based preemptive scheduling ensures that safety critical jobs, such as motor braking or sensor acquisition, interrupt lower priority background logging tasks immediately. FreeRTOS and Zephyr are popular real time operating systems used in robotics, medical instruments, and automotive controllers.

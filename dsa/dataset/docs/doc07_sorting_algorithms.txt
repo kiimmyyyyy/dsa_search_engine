@@ -1,0 +1,5 @@
+Sorting Algorithms and Time Complexity
+
+Sorting arranges records into ascending or descending order so searching and reporting become faster. Simple sorting algorithms like bubble sort, insertion sort, and selection sort use nested loops and run in quadratic time on large datasets, though insertion sort performs well on nearly sorted inputs.
+
+Efficient comparison algorithms such as merge sort and quicksort divide the input recursively. Merge sort guarantees linearithmic worst case time using extra memory, while quicksort runs very fast in place with a good pivot selection. Heapsort also guarantees linearithmic time using a binary heap without needing extra array space.

@@ -1,0 +1,5 @@
+Arrays and Linked Lists in Data Structures
+
+An array stores elements in contiguous memory locations, allowing constant time random access using an index. Because array memory is allocated in a single block, inserting or deleting elements in the middle requires shifting subsequent elements. Static arrays have a fixed capacity, whereas dynamic arrays resize automatically when full.
+
+A linked list connects nodes using pointers instead of contiguous memory. Each node holds a data value and a reference to the next node. Singly linked lists allow forward traversal, while doubly linked lists maintain pointers to both the next and previous nodes. Linked lists make insertions and deletions fast when a pointer to the node is already known, though searching for a value requires linear traversal from the head node.

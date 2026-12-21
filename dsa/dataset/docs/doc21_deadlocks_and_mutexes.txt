@@ -1,0 +1,5 @@
+Concurrency, Mutexes, and Deadlock Prevention
+
+Multithreaded programs share memory across threads, which can cause race conditions when two threads update the same variable simultaneously. Mutual exclusion locks, known as mutexes, and semaphores protect critical sections so only one thread modifies shared state at a time.
+
+Improper lock ordering can cause a deadlock, where threads wait forever for resources held by each other. Deadlocks occur when mutual exclusion, hold and wait, no preemption, and circular wait conditions all hold simultaneously. Engineers prevent deadlocks by enforcing a strict global lock acquisition order or using lock timeouts.

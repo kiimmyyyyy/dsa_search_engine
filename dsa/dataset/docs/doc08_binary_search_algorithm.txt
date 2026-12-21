@@ -1,0 +1,5 @@
+Binary Search Algorithm on Sorted Data
+
+Binary search locates a target value inside a sorted array by repeatedly dividing the search interval in half. At each step, the algorithm compares the middle element against the target. If the target is smaller, search continues in the left half; if larger, search continues in the right half.
+
+Because each comparison eliminates half of the remaining items, binary search runs in logarithmic time. Unlike linear search, which checks items one by one, binary search can find an item among millions of sorted entries in roughly twenty comparisons. Binary search also extends to finding lower bounds, upper bounds, and range boundaries.

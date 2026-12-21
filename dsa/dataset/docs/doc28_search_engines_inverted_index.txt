@@ -1,0 +1,5 @@
+Search Engines, Inverted Indexes, and TF-IDF Ranking
+
+Modern search engines index massive document collections before any user types a query. Instead of scanning every document linearly, a search engine builds an inverted index mapping every token to the list of documents where it appears.
+
+To rank matching documents by relevance, search engines commonly compute TF-IDF scores. Term frequency rewards documents where the searched keyword appears often, while inverse document frequency downweights overly common words like the or and. Combining an inverted index with a trie for autocomplete and edit distance for autocorrect delivers fast and accurate search results.

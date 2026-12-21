@@ -1,0 +1,5 @@
+Stacks and Queues for Ordered Processing
+
+A stack is a linear data structure that follows the Last In, First Out principle. Elements are added with a push operation and removed with a pop operation from the top of the stack. Stacks are essential in computer engineering for function call management, recursion tracking, expression evaluation, and undo features in editors.
+
+A queue follows the First In, First Out principle, meaning the earliest inserted element is removed first. Enqueue adds an item to the rear of the queue, and dequeue removes an item from the front. Queues are widely used in operating system task scheduling, printer buffers, network packet buffering, and breadth first search traversal across graphs.

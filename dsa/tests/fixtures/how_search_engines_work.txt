@@ -1,0 +1,7 @@
+How Search Engines Work
+
+A search engine answers queries by looking up an inverted index. During indexing, every document is split into tokens, normalized, and stored in a structure that maps each term to the list of documents that contain it, along with the positions of the term.
+
+When a user submits a query, the engine retrieves candidate documents from the index and ranks them. The most widely used ranking function is BM25, which combines term frequency, inverse document frequency and document length normalization. Terms that are rare across the collection contribute more to the score than common words.
+
+Modern search interfaces also help users formulate queries. Autocomplete predicts the rest of a query from a prefix, using term frequencies and common word pairs. Autocorrect detects misspelled words by comparing them with the vocabulary using edit distance, then suggests the nearest valid term. Snippets with highlighted terms show why each result matched.

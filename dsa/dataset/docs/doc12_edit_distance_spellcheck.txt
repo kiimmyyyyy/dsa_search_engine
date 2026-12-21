@@ -1,0 +1,5 @@
+Edit Distance and Autocorrect Algorithms
+
+Levenshtein edit distance measures the minimum number of single character edits required to transform one string into another. Allowed edits are character insertion, character deletion, and character substitution. Using a two dimensional dynamic programming table, edit distance compares prefixes of two words systematically.
+
+Search engines rely on edit distance for typo tolerance and autocorrect suggestions. When a user enters a misspelled query or transposes letters by mistake, the autocorrect engine computes edit distance against valid dictionary terms and suggests the closest match. Pairing edit distance with a BK tree or word frequency score makes typo correction both fast and accurate.

@@ -1,0 +1,5 @@
+FPGAs and Hardware Description with Verilog
+
+A Field Programmable Gate Array is a reconfigurable integrated circuit containing arrays of programmable logic blocks, lookup tables, and routing interconnects. Unlike a standard microcontroller that executes software instructions sequentially, an FPGA implements custom parallel digital hardware circuits.
+
+Computer engineers design FPGA architectures using hardware description languages such as Verilog or VHDL. Simulation testbenches verify timing, clock synchronization, and signal integrity before synthesizing the bitstream onto physical silicon. FPGAs are widely used in high speed signal processing, hardware accelerators, and custom telecommunications switches.

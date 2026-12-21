@@ -1,0 +1,5 @@
+Compilers, Lexical Analysis, and Syntax Trees
+
+A compiler translates human readable source code into optimized machine instructions. The front end begins with lexical analysis, breaking raw characters into tokens such as keywords, identifiers, and operators. Next, a parser validates grammar rules using stacks and constructs an abstract syntax tree.
+
+Semantic analysis checks variable types using a hash table symbol table, and the back end applies optimizations such as dead code elimination and register allocation before generating assembly output.

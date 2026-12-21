@@ -1,0 +1,13 @@
+# Machine Learning Basics
+
+Machine learning is the study of algorithms that improve automatically through experience. Instead of writing explicit rules, we give a learning algorithm examples and let it discover patterns.
+
+## Types of learning
+
+- **Supervised learning** uses labeled examples to learn a mapping from inputs to outputs. Classification and regression are the two classic tasks.
+- **Unsupervised learning** finds structure in unlabeled data, for example clustering customers into groups.
+- **Reinforcement learning** trains an agent to choose actions that maximize a reward.
+
+## Evaluating models
+
+Split your data into training, validation and test sets. A model that scores well on training data but poorly on the test set is overfitting. Cross-validation gives a more reliable estimate of how a model will perform on new data. Common metrics include accuracy, precision, recall and the F1 score.

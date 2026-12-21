@@ -1,0 +1,5 @@
+Virtual Memory and Paging Management
+
+Virtual memory gives each running program an isolated contiguous address space even when physical RAM is fragmented or smaller than total demand. The operating system divides virtual memory into fixed size pages and maps them to physical memory frames using page tables.
+
+A hardware Translation Lookaside Buffer caches recent virtual to physical address translations for speed. When a process accesses a page not currently in RAM, a page fault triggers the operating system to load the page from disk storage. Efficient page replacement algorithms reduce page faults and prevent system thrashing.

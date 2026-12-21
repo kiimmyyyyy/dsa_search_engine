@@ -1,0 +1,7 @@
+Introduction to Neural Networks
+
+A neural network is a machine learning model built from layers of simple units called neurons. Each neuron computes a weighted sum of its inputs and passes the result through an activation function such as ReLU or sigmoid.
+
+Training a neural network means adjusting the weights so that the network's predictions match the training data. The standard algorithm is backpropagation, which computes the gradient of the loss function with respect to every weight, followed by gradient descent to update them.
+
+Deep learning refers to neural networks with many layers. Convolutional networks excel at image recognition, while recurrent networks and transformers are used for language and sequence modeling. Overfitting is a common problem, and techniques such as dropout, regularization and early stopping help the network generalize to unseen data.

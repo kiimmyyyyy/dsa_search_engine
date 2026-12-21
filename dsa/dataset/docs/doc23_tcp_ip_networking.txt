@@ -1,0 +1,5 @@
+TCP IP Networking and Reliable Packet Delivery
+
+The Internet operates on layered communication protocols centered around IP and TCP. The Internet Protocol handles addressing and packet routing across independent networks, while the Transmission Control Protocol guarantees reliable, ordered byte stream delivery between applications.
+
+TCP establishes connections through a three way handshake and detects lost packets using sequence numbers and acknowledgments. Congestion control algorithms dynamically adjust transmission rates so routers do not overflow. For real time audio or video streaming where low latency matters more than retransmission, applications often prefer UDP instead of TCP.

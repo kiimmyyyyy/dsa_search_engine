@@ -1,0 +1,5 @@
+Cache Memory and the Memory Hierarchy
+
+Computer systems balance speed and cost using a memory hierarchy ranging from fast CPU registers and SRAM cache down to larger DRAM main memory and solid state storage. Because main memory is much slower than the processor clock, L1, L2, and L3 caches store recently accessed instructions and data close to the CPU core.
+
+Caches exploit temporal locality and spatial locality. Data structures such as contiguous arrays benefit strongly from spatial locality because adjacent elements load together in a cache line. Cache replacement policies such as Least Recently Used determine which block is evicted when a cache set becomes full.

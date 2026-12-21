@@ -1,0 +1,5 @@
+Tries and Prefix Trees for Fast Autocomplete
+
+A trie, also called a prefix tree, stores strings by splitting each word into individual characters along tree edges. Words that share a common prefix share the same path from the root node. Because lookup depends only on word length rather than total dictionary size, a trie retrieves prefix matches rapidly.
+
+Tries are the standard data structure behind search engine autocomplete suggestions, spell checkers, and IP routing tables. When a user types a short word prefix, the search engine walks down the trie to locate all valid completions and ranks them by word frequency.

@@ -1,0 +1,5 @@
+Machine Learning Foundations and Decision Trees
+
+Machine learning algorithms discover patterns directly from training datasets instead of following explicitly programmed rules. Supervised learning trains models on labeled examples for tasks such as spam filtering, image classification, and medical diagnosis.
+
+Decision trees split datasets recursively based on feature thresholds to make interpretable predictions, while gradient descent optimizes numerical weights in linear regression and neural networks. Clean data preprocessing, tokenization, and careful evaluation metrics prevent overfitting and measure generalization on unseen test inputs.

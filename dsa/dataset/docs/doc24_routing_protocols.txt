@@ -1,0 +1,5 @@
+Network Routing Protocols and Path Selection
+
+Routers direct data packets across interconnected computer networks by consulting forwarding tables. Routing protocols automatically discover network topology changes and recalculate optimal paths when links fail or traffic shifts.
+
+Link state routing protocols such as OSPF flood topology maps across routers and run Dijkstra shortest path algorithm locally to build routing tables. Distance vector protocols exchange neighbor distance estimates iteratively. Efficient IP address lookup in high speed routers frequently relies on compressed prefix tries to match subnet masks rapidly.

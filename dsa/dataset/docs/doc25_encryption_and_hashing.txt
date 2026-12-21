@@ -1,0 +1,5 @@
+Cryptography, Encryption, and Secure Hashing
+
+Cryptography protects sensitive data against unauthorized reading and tampering across computer networks. Symmetric encryption algorithms such as AES use a single shared secret key to encrypt and decrypt large files rapidly. Asymmetric encryption such as RSA uses a public key for encryption and a private key for decryption, enabling secure key exchange.
+
+Cryptographic hash functions like SHA 256 produce a fixed length digest from arbitrary input data. Unlike hash table functions built for speed, cryptographic hashes resist collisions and preimage attacks, making them essential for digital signatures, software verification, and secure password storage.

@@ -1,0 +1,5 @@
+Relational Databases and B+ Tree Indexing
+
+Relational databases store structured records inside tables composed of rows and columns, connected through primary keys and foreign keys. Structured Query Language lets applications filter, join, and aggregate records declaratively while transactions guarantee ACID reliability.
+
+Searching millions of rows without an index forces a full table scan. Database engines accelerate queries by building B+ tree indexes on frequently searched columns, allowing logarithmic point lookups and fast sequential range scans across leaf nodes.

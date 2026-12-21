@@ -1,0 +1,5 @@
+Graph Traversal with Breadth First and Depth First Search
+
+Graphs model networks of vertices connected by edges, representing roads, circuit connections, or web links. Breadth First Search explores a graph layer by layer using a queue, visiting all immediate neighbors before moving deeper. On unweighted graphs, breadth first search guarantees finding the shortest path in terms of edge count.
+
+Depth First Search explores as far as possible along each branch before backtracking, using recursion or an explicit stack. Depth first search is ideal for cycle detection, topological sorting, maze generation, and finding connected components in complex computer networks.

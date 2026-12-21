@@ -1,0 +1,5 @@
+Dijkstra Shortest Path Algorithm
+
+Dijkstra algorithm computes the shortest path from a starting vertex to all reachable vertices in a weighted graph with non negative edge weights. The algorithm maintains tentative distance values and uses a min priority queue to greedily expand the closest unvisited node.
+
+Whenever a shorter route to a neighbor is discovered through the current vertex, its distance is updated through edge relaxation. Dijkstra algorithm is widely applied in GPS navigation maps, network packet routing protocols, and robotics path planning where distance, latency, or travel cost varies across edges.

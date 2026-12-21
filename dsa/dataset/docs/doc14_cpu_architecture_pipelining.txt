@@ -1,0 +1,5 @@
+CPU Architecture and Instruction Pipelining
+
+Modern central processing units execute machine instructions through a sequence of stages including instruction fetch, decode, execute, memory access, and write back. Instruction pipelining overlaps these stages across consecutive instructions so multiple instructions are processed simultaneously, increasing overall processor throughput.
+
+Pipeline hazards can stall execution when instructions depend on previous results or branch decisions. Data hazards are mitigated using forwarding paths, while control hazards use branch prediction hardware. Understanding CPU architecture helps engineers write cache friendly algorithms that minimize stalls and maximize instruction level parallelism.

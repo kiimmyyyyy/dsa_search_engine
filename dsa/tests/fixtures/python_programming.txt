@@ -1,0 +1,13 @@
+# Python Programming Guide
+
+Python is a high-level programming language known for readable syntax and a large standard library. It supports object-oriented, functional and procedural styles.
+
+## Data structures
+
+Lists are ordered, mutable sequences. Dictionaries map keys to values and offer constant-time lookup on average. Sets store unique elements, and tuples are immutable sequences. Comprehensions provide a concise way to build these collections.
+
+## Functions and modules
+
+Functions are defined with `def` and can take default arguments, keyword arguments and variable-length argument lists. Code is organized into modules and packages, which are imported with the `import` statement. Virtual environments keep the dependencies of each project separate.
+
+Python is widely used for data analysis, web development, automation and machine learning thanks to libraries such as NumPy, pandas and scikit-learn.

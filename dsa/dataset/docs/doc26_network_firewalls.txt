@@ -1,0 +1,5 @@
+Network Security, Firewalls, and Intrusion Detection
+
+A network firewall monitors incoming and outgoing traffic and enforces security rules based on IP addresses, port numbers, and transport protocols. Packet filtering firewalls inspect individual packet headers, while stateful firewalls track active connection sessions to block unsolicited external traffic.
+
+Intrusion detection systems analyze network payloads for suspicious signatures, port scans, or denial of service floods. Combining firewalls with encrypted VPN tunnels and least privilege access policies protects enterprise databases, campus networks, and cloud servers from unauthorized intrusion.

@@ -1,0 +1,5 @@
+Hash Tables and Collision Resolution
+
+A hash table stores key value pairs and provides fast average case lookup, insertion, and deletion. A hash function converts a search key into an array index. When two different keys map to the same index, a collision occurs.
+
+Common collision resolution strategies include separate chaining and open addressing. Separate chaining stores a linked list or bucket of entries at each table slot. Open addressing probes alternative slots inside the array using linear probing, quadratic probing, or double hashing. Hash tables power compiler symbol tables, database caches, password verification workflows, and inverted index lookups inside modern search engines.

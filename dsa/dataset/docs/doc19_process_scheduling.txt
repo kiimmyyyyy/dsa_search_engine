@@ -1,0 +1,5 @@
+Operating System Process Scheduling Algorithms
+
+An operating system manages multiple running programs by sharing CPU cores across processes and threads. A scheduler selects which ready process receives CPU time next using queues and priority rules.
+
+First Come First Served executes processes in arrival order, while Shortest Job First minimizes average waiting time when burst lengths are known. Round Robin assigns each process a fixed time quantum to keep interactive applications responsive. Multilevel feedback queues dynamically adjust process priorities so background batch computations do not starve user interface responsiveness.

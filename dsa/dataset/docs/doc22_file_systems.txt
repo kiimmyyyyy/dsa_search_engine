@@ -1,0 +1,5 @@
+File Systems and Storage Indexing
+
+A file system organizes raw disk blocks into named files, directories, and metadata permissions. Data structures such as index nodes store file sizes, timestamps, and pointers to physical storage blocks scattered across solid state drives or hard disks.
+
+To locate files quickly within large directories, modern file systems use balanced tree structures like B trees and B+ trees. Journaling file systems record pending metadata changes in a log before modifying main disk structures, protecting data integrity if power fails unexpectedly during a write operation.

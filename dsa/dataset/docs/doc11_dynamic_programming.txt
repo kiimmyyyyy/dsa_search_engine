@@ -1,0 +1,5 @@
+Dynamic Programming and Optimal Substructure
+
+Dynamic programming solves complex optimization problems by breaking them into smaller overlapping subproblems and storing their solutions to avoid repeated computation. Unlike plain recursion, which may recompute identical states exponentially many times, dynamic programming saves results using top down memoization or bottom up tabulation.
+
+Classic applications include Fibonacci calculation, knapsack resource allocation, shortest path in directed acyclic graphs, longest common subsequence, and edit distance string matching. In computer engineering, dynamic programming improves performance in DNA sequence alignment, compiler code optimization, and spell correction engines.

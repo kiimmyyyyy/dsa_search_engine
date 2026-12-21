@@ -1,0 +1,5 @@
+Microcontrollers and Embedded Hardware Interfacing
+
+A microcontroller integrates a processor core, volatile RAM, flash memory, and programmable input output peripherals onto a single chip. Computer engineering students commonly use microcontroller boards such as Arduino, ESP32, and STM32 to read sensors and control motors, displays, and relays.
+
+Communication protocols like UART, SPI, and I2C allow a microcontroller to exchange serial data with temperature sensors, analog to digital converters, and wireless modules. Hardware timers and interrupts enable deterministic real time responses without constantly polling pin states inside the main program loop.
